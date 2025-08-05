@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/huesos/static/css/main.b8ca2dc5.css",
+    "main.js": "/huesos/static/js/main.d2144ef0.js",
+    "static/js/453.934a770c.chunk.js": "/huesos/static/js/453.934a770c.chunk.js",
+    "static/media/craneo.JPG": "/huesos/static/media/craneo.3c94b90eb923a2f7ea66.JPG",
+    "index.html": "/huesos/index.html",
+    "main.b8ca2dc5.css.map": "/huesos/static/css/main.b8ca2dc5.css.map",
+    "main.d2144ef0.js.map": "/huesos/static/js/main.d2144ef0.js.map",
+    "453.934a770c.chunk.js.map": "/huesos/static/js/453.934a770c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b8ca2dc5.css",
+    "static/js/main.d2144ef0.js"
+  ]
+}
