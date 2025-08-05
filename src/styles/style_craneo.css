@@ -1,0 +1,95 @@
+#seccion_botones{
+    display: flex;  
+    position: relative;
+    justify-content: center;
+    background-image: var(--fondo-dinamico);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 500px;
+}
+
+#contenedor_boton_craneo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 15%;
+    margin-top: 2%;
+}
+
+.formato_boton1{
+    position: absolute;
+    top: 75px;
+    left: 500px;
+    height: 4%;
+}
+
+.formato_boton2{
+    position: absolute;
+    top: 75px;
+    left: 750px;
+    height: 4%;
+}
+
+.formato_boton3{
+    position: absolute;
+    top: 200px;
+    left: 400px;
+    height: 4%;
+}
+
+.formato_boton4{
+    position: absolute;
+    top: 220px;
+    left: 450px;
+    height: 4%;
+}
+
+.formato_boton5{
+    position: absolute;
+    top: 220px;
+    left: 475px;
+    height: 4%;
+}
+
+.formato_boton6{
+    position: absolute;
+    top: 180px;
+    left: 515px;
+    height: 4%;
+}
+
+.formato_boton7{
+    position: absolute;
+    top: 300px;
+    left: 775px;
+    height: 4%;
+}
+
+.formato_boton8{
+    position: absolute;
+    top: 200px;
+    left: 625px;
+    height: 4%;
+}
+
+.formato_boton9{
+    position: absolute;
+    top: 275px;
+    left: 475px;
+    height: 4%;
+}
+
+.formato_boton10{
+    position: absolute;
+    top: 300px;
+    left: 425px;
+    height: 4%;
+}
+
+.formato_boton11{
+    position: absolute;
+    top: 410px;
+    left: 500px;
+    height: 4%;
+} 
